@@ -4,7 +4,9 @@
 
 ## 1. Entendimiento del negocio y enfoque analítico
 
-Este es el [documento del proyecto](https://github.com/ddi4z/Proyecto-inteligencia-de-negocios)
+Este es el [documento del proyecto en este repositorio](https://github.com/ddi4z/Proyecto-inteligencia-de-negocios)
+
+Este es el [link del documento del proyecto](https://uniandes-my.sharepoint.com/:w:/g/personal/d_diazm_uniandes_edu_co/ER9woCAXiKZIqpSGNHayg-YBBxa88iXqFqauUJymRP1cdA?e=RdHk2O)
 
 Se analizó la oportunidad y el problema de negocio, estableciendo los objetivos, criterios de éxito, el impacto y el enfoque analítico respectivo para la clasificación de textos
  
@@ -14,7 +16,9 @@ Se cargaron los datos y se inició su proceso de entendimiento. En este, se pudo
 
 Posteriormente, en la preparación de datos se realizó One Hot Encoding. El procesamiento de texto utilizó técnicas de stemming, lematización y nm-gramas. También se dividió el conjunto de entrenamiento en dos para tener un conjunto de validación, se aplicó el balanceo de clases SMOTE y se estandarizaron los atributos resultantes. 
 
-Este es el [cuaderno del proyecto](https://github.com/ddi4z/Proyecto-inteligencia-de-negocios)
+Este es el [cuaderno del proyecto en este repositorio](https://github.com/ddi4z/Proyecto-inteligencia-de-negocios)
+
+Este es el [link del cuaderno del proyecto](https://colab.research.google.com/drive/)
 
 ## 3. Modelado y evaluación 
 
@@ -24,7 +28,9 @@ Se utilizaron tres algoritmos diferentes de clasificación (Árbol de decisión,
 
 Se hizo una descripción de los resultados obtenidos para escoger el mejor modelo. También se hizo un análisis de las palabras identificadas.
 
-Estos son los [datos de prueba compartidos](https://drive.google.com/drive/u/0/home)
+Estos son los [datos de entrenamiento preparados en este repositorio](https://github.com/ddi4z/Proyecto-inteligencia-de-negocios)
+
+Estos son los [datos de prueba compartidos con las predicciones](https://drive.google.com/drive/u/0/home)
 
 Este es el [video del proyecto](https://www.youtube.com/feed/library)
 
