@@ -18,7 +18,7 @@ Posteriormente, en la preparación de datos se realizó One Hot Encoding. El pro
 
 Este es el [cuaderno del proyecto en este repositorio](https://github.com/ddi4z/Proyecto-inteligencia-de-negocios)
 
-Este es el [link del cuaderno del proyecto](https://colab.research.google.com/drive/)
+Este es el [link del cuaderno del proyecto](https://colab.research.google.com/drive/1LbAAscVU_HIuAfz3lz61pjEbeHMfEn4z?usp=sharing)
 
 ## 3. Modelado y evaluación 
 
@@ -27,8 +27,9 @@ Se utilizaron tres algoritmos diferentes de clasificación (Árbol de decisión,
 ## 4. Resultados 
 
 Se hizo una descripción de los resultados obtenidos para escoger el mejor modelo. También se hizo un análisis de las palabras identificadas.
+Esta es la [carpeta de los csv](https://uniandes-my.sharepoint.com/:f:/g/personal/ss_cardenas_uniandes_edu_co/Eq_U9Ckw2gZEii5WbWXNmQcBYB5-af14hx2QX0tsulCNjw?e=ap0WSG)
 
-Estos son los [datos de entrenamiento preparados en este repositorio](https://github.com/ddi4z/Proyecto-inteligencia-de-negocios)
+Estos son los [datos de entrenamiento preparados](https://uniandes-my.sharepoint.com/:x:/g/personal/ss_cardenas_uniandes_edu_co/EYDGR4UjbqBCueXalKFz0U0Bq1k5GdlvyrAndfOzDxPjuw?e=s2KW45)
 
 Estos son los [datos de prueba compartidos con las predicciones](https://drive.google.com/drive/u/0/home)
 
