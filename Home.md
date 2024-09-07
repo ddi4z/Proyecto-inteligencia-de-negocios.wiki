@@ -4,7 +4,7 @@
 
 ## 1. Entendimiento del negocio y enfoque analítico
 
-Este es el [documento del proyecto](https://uniandes-my.sharepoint.com/:w:/g/personal/d_diazm_uniandes_edu_co/ER9woCAXiKZIqpSGNHayg-YBBxa88iXqFqauUJymRP1cdA?e=8veUek)
+Este es el [documento del proyecto](https://github.com/ddi4z/Proyecto-inteligencia-de-negocios)
 
 Se analizó la oportunidad y el problema de negocio, estableciendo los objetivos, criterios de éxito, el impacto y el enfoque analítico respectivo para la clasificación de textos
  
@@ -14,7 +14,7 @@ Se cargaron los datos y se inició su proceso de entendimiento. En este, se pudo
 
 Posteriormente, en la preparación de datos se realizó One Hot Encoding. El procesamiento de texto utilizó técnicas de stemming, lematización y nm-gramas. También se dividió el conjunto de entrenamiento en dos para tener un conjunto de validación, se aplicó el balanceo de clases SMOTE y se estandarizaron los atributos resultantes. 
 
-Este es el [cuaderno en Google Colab](https://colab.research.google.com/drive/1LbAAscVU_HIuAfz3lz61pjEbeHMfEn4z?usp=sharing)
+Este es el [cuaderno del proyecto](https://github.com/ddi4z/Proyecto-inteligencia-de-negocios)
 
 ## 3. Modelado y evaluación 
 
