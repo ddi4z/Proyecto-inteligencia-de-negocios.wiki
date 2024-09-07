@@ -22,7 +22,7 @@ Este es el [link del cuaderno del proyecto](https://colab.research.google.com/dr
 
 ## 3. Modelado y evaluación 
 
-Se utilizaron tres algoritmos diferentes de clasificación (Árbol de decisión, KNN y otro). Se presentaron las métricas de evaluación respectivas junto a la matriz de confusión con el fin de determinar el mejor modelo para esta labor dados los datos. 
+Se utilizaron tres algoritmos diferentes de clasificación (Árbol de decisión, KNN y Gradient Boosting). Se presentaron las métricas de evaluación respectivas junto a la matriz de confusión con el fin de determinar el mejor modelo para esta labor dados los datos. 
 
 ## 4. Resultados 
 
