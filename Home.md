@@ -18,7 +18,7 @@ Posteriormente, en la preparación de datos se realizó One Hot Encoding. El pro
 
 Este es el [cuaderno del proyecto en este repositorio](https://github.com/ddi4z/Proyecto-inteligencia-de-negocios)
 
-Este es el [link del cuaderno del proyecto](https://colab.research.google.com/drive/1LbAAscVU_HIuAfz3lz61pjEbeHMfEn4z?usp=sharing)
+Este es el [link del cuaderno del proyecto](https://colab.research.google.com/drive/1KpGsWntwHp3Mbfy2D5MUqkrsWCrA8xL_?usp=sharing)
 
 ## 3. Modelado y evaluación 
 
@@ -31,7 +31,7 @@ Esta es la [carpeta de los csv](https://uniandes-my.sharepoint.com/:f:/g/persona
 
 Estos son los [datos de entrenamiento preparados](https://uniandes-my.sharepoint.com/:x:/g/personal/ss_cardenas_uniandes_edu_co/EYDGR4UjbqBCueXalKFz0U0Bq1k5GdlvyrAndfOzDxPjuw?e=s2KW45)
 
-Estos son los [datos de prueba compartidos con las predicciones](https://uniandes-my.sharepoint.com/:x:/r/personal/ss_cardenas_uniandes_edu_co/Documents/Archivos%20BI/predicciones.csv?d=w997bd06ae89f4ba0ab577eb111773fd4&csf=1&web=1&e=l5xO7c)
+Estos son los [datos de prueba compartidos con las predicciones](https://uniandes-my.sharepoint.com/:x:/g/personal/ss_cardenas_uniandes_edu_co/EV27LBxKko5BkzGUQhtoMaMBtkMT3dc9Ep0CbmJDLXsl-A?e=2bUSDl)
 
 Este es el [video del proyecto](https://youtu.be/qsHRt4P-29M)
 
