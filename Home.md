@@ -31,9 +31,9 @@ Esta es la [carpeta de los csv](https://uniandes-my.sharepoint.com/:f:/g/persona
 
 Estos son los [datos de entrenamiento preparados](https://uniandes-my.sharepoint.com/:x:/g/personal/ss_cardenas_uniandes_edu_co/EYDGR4UjbqBCueXalKFz0U0Bq1k5GdlvyrAndfOzDxPjuw?e=s2KW45)
 
-Estos son los [datos de prueba compartidos con las predicciones](https://drive.google.com/drive/u/0/home)
+Estos son los [datos de prueba compartidos con las predicciones](https://uniandes-my.sharepoint.com/:x:/r/personal/ss_cardenas_uniandes_edu_co/Documents/Archivos%20BI/predicciones.csv?d=w997bd06ae89f4ba0ab577eb111773fd4&csf=1&web=1&e=l5xO7c)
 
-Este es el [video del proyecto](https://www.youtube.com/feed/library)
+Este es el [video del proyecto](https://youtu.be/qsHRt4P-29M)
 
 ## 5. Mapa de actores relacionado con el producto de datos creado
 
